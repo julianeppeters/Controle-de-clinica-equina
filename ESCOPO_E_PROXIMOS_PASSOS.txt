@@ -1,0 +1,18 @@
+ESCOPO E PROXIMOS PASSOS
+
+Esta entrega e um prototipo administrativo local para Windows.
+
+Proximas etapas recomendadas antes de uso real:
+1. Validar requisitos com veterinarios e equipe administrativa.
+2. Criar telas graficas e validacao rigorosa de datas/documentos.
+3. Completar cadastro clinico e reprodutivo: ciclo estral, cio, doadora,
+   receptora, garanhao, cobertura, inseminacao, coleta, processamento,
+   transferencia, gestacao, parto e desfecho.
+4. Implementar agenda com alertas e relatorios PDF/CSV.
+5. Implementar edicao/cancelamento com trilha de auditoria completa.
+6. Criptografar dados sensiveis e backups; definir restauracao testada.
+7. Para uso em varios computadores, migrar para arquitetura cliente-servidor
+   com banco PostgreSQL, API autenticada, TLS e controle de acesso central.
+8. Realizar testes, revisao de seguranca e avaliacao de conformidade com LGPD.
+
+Nao inserir dados pessoais reais antes da revisao e aprovacao da implantacao.
